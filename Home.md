@@ -1,4 +1,4 @@
-Welcome to the Snake18 wiki!
+
 ¿Qué necesitamos?
 Menu 
 Acceso a dificultades
